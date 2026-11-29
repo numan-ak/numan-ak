@@ -5,13 +5,14 @@
 Computer Engineer, focused on **applied AI engineering and AI security**: putting LLMs into real business workflows, and making sure agents can be trusted when they do.
 
 - 🏭 IT intern at a chemical manufacturer (2026): corporate website, internal tools, ERP/CRM integrations
-- 🛍️ Co-founder & e-commerce tech manager
+- 🛍️ Co-founder & e-commerce tech manager at [**Vizyon Pelle**](https://github.com/numanak-b221210105/vizyon-pelle), a fur & leather atelier in Istanbul: built its storefront and admin panel from scratch
 - 🔧 Also into full-stack web, GIS, computer graphics and IoT
 
 ### Featured projects
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**Vizyon Pelle**](https://github.com/numanak-b221210105/vizyon-pelle) · ▶ live soon | Luxury e-commerce for an Istanbul fur atelier: a 3D rotating rack lit by a chandelier, canvas fur you can stroke, scheduled occasion themes, 4 languages and 4 currencies with central-bank rates, LLM product translation, and an iOS-style admin panel. Zero npm dependencies | JavaScript · Node.js · node:sqlite · Canvas · Web Audio |
 | [**Kâtip**](https://github.com/numanak-b221210105/katip) · [▶ open](https://numanak-b221210105.github.io/katip/) | On-device speech-to-text notebook: live Whisper transcription in the browser (WebGPU/WASM), installable PWA for phone and desktop, works offline, nothing uploaded | TypeScript · Transformers.js · ONNX · PWA |
 | [**Tellal**](https://github.com/numanak-b221210105/tellal) · [▶ open](https://numanak-b221210105.github.io/tellal/) | Social media assistant for small businesses: plans a week of Instagram posts, Reels and Stories from your own photos, swipe-to-approve, publishes on time, per-reach insights, comment reply drafts and ad budget suggestions; checks Instagram limits and Turkish ad rules | Python · FastAPI · Instagram Graph API · Pyodide · PWA |
 | [**Meydan**](https://github.com/numanak-b221210105/meydan) · [▶ play](https://numanak-b221210105.github.io/meydan/) | An arcade of ten classic games, each with a different AI (alpha-beta, expectiminimax, MCTS, A*, genetic algorithm, neuroevolution, probabilistic solver) and a live console that shows how it thinks | TypeScript · Web Workers · Canvas · Vitest |
@@ -28,7 +29,7 @@ Computer Engineer, focused on **applied AI engineering and AI security**: puttin
 - **Prompt Injection Detector**: detecting direct and indirect prompt injection against tool-using agents, in Turkish and English
 
 ### Tech
-`Python` `TypeScript` `C` `C#` `C++` `FastAPI` `SQL` `SQLite` `RAG` `Docker` `GitHub Actions` `LLM APIs` `MCP` `Evals` `Game AI` `Speech AI` `PWA` `Pyodide / WebAssembly` `QGIS`
+`Python` `TypeScript` `JavaScript` `Node.js` `C` `C#` `C++` `FastAPI` `SQL` `SQLite` `RAG` `Docker` `GitHub Actions` `LLM APIs` `MCP` `Evals` `Game AI` `Speech AI` `Canvas` `Web Audio` `i18n` `PWA` `Pyodide / WebAssembly` `QGIS`
 
 ### Contact
 💼 [linkedin.com/in/numan-ak-b93555210](https://www.linkedin.com/in/numan-ak-b93555210)
