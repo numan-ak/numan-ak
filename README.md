@@ -13,6 +13,8 @@ Computer Engineer, focused on **applied AI engineering and AI security**: puttin
 | Project | What it does | Stack |
 |---|---|---|
 | [**Vizyon Pelle**](https://github.com/numanak-b221210105/vizyon-pelle) · ▶ live soon | Luxury e-commerce for an Istanbul fur atelier: a 3D rotating rack lit by a chandelier, canvas fur you can stroke, scheduled occasion themes, 4 languages and 4 currencies with central-bank rates, LLM product translation, and an iOS-style admin panel. Zero npm dependencies | JavaScript · Node.js · node:sqlite · Canvas · Web Audio |
+| [**Kalkan**](https://github.com/numanak-b221210105/kalkan) | Security gateway that lets AI agents use enterprise systems over MCP: Ed25519 agent tokens, RBAC with per agent rate limits, human approval for critical actions, an append only audit log and prompt injection screening of tool output | Python · FastAPI · MCP · PyJWT |
+| [**Gözcü**](https://github.com/numanak-b221210105/gozcu) | Turkish and English prompt injection detector for tool using LLM agents: attack simulation with a local agent, a 3,075 sample dataset and an SVM to MiniLM cascade (F1 91.6 % in grouped CV), served by FastAPI in Docker | Python · scikit-learn · sentence-transformers · FastAPI · Docker |
 | [**Kâtip**](https://github.com/numanak-b221210105/katip) · [▶ open](https://numanak-b221210105.github.io/katip/) | On-device speech-to-text notebook: live Whisper transcription in the browser (WebGPU/WASM), installable PWA for phone and desktop, works offline, nothing uploaded | TypeScript · Transformers.js · ONNX · PWA |
 | [**Tellal**](https://github.com/numanak-b221210105/tellal) · [▶ open](https://numanak-b221210105.github.io/tellal/) | Social media assistant for small businesses: plans a week of Instagram posts, Reels and Stories from your own photos, swipe-to-approve, publishes on time, per-reach insights, comment reply drafts and ad budget suggestions; checks Instagram limits and Turkish ad rules | Python · FastAPI · Instagram Graph API · Pyodide · PWA |
 | [**Meydan**](https://github.com/numanak-b221210105/meydan) · [▶ play](https://numanak-b221210105.github.io/meydan/) | An arcade of ten classic games, each with a different AI (alpha-beta, expectiminimax, MCTS, A*, genetic algorithm, neuroevolution, probabilistic solver) and a live console that shows how it thinks | TypeScript · Web Workers · Canvas · Vitest |
@@ -23,10 +25,6 @@ Computer Engineer, focused on **applied AI engineering and AI security**: puttin
 | [**SAÜ Campus Map**](https://github.com/numanak-b221210105/sau-kampus-qgis-harita) | Sakarya University Esentepe Campus map with data validation | QGIS |
 | [**tarsau-archiver**](https://github.com/numanak-b221210105/tarsau-archiver) | File archiver | C |
 | [**SakaryaFitness**](https://github.com/numanak-b221210105/SakaryaFitness) | Fitness center application | C# |
-
-### In progress
-- **MCP Agent Gateway**: security gateway for AI agents using enterprise systems over MCP (access control, human approval, audit logs, threat detection)
-- **Prompt Injection Detector**: detecting direct and indirect prompt injection against tool-using agents, in Turkish and English
 
 ### Tech
 `Python` `TypeScript` `JavaScript` `Node.js` `C` `C#` `C++` `FastAPI` `SQL` `SQLite` `RAG` `Docker` `GitHub Actions` `LLM APIs` `MCP` `Evals` `Game AI` `Speech AI` `Canvas` `Web Audio` `i18n` `PWA` `Pyodide / WebAssembly` `QGIS`
