@@ -1,6 +1,15 @@
+<a href="https://numanak-b221210105.github.io"><img src="https://numanak-b221210105.github.io/og-image.png" alt="Numan AK — portfolio" width="100%"></a>
+
+<p align="center">
+  <a href="https://numanak-b221210105.github.io"><b>▶ numanak-b221210105.github.io</b></a><br>
+  <sub>Portfolio · terminal mode (press <code>`</code>) · live project scenes · TR / EN</sub>
+</p>
+
 # Hi, I'm Numan AK 👋
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-numanak--b221210105.github.io-3ee89a?logo=githubpages&logoColor=white)](https://numanak-b221210105.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Numan_AK-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/numan-ak-b93555210)
+[![Email](https://img.shields.io/badge/Email-numanak42%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:numanak42@gmail.com)
 
 Computer Engineer, focused on **applied AI engineering and AI security**: putting LLMs into real business workflows, and making sure agents can be trusted when they do.
 
@@ -12,7 +21,7 @@ Computer Engineer, focused on **applied AI engineering and AI security**: puttin
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Vizyon Pelle**](https://github.com/numanak-b221210105/vizyon-pelle) · [▶ open](https://vizyon-pelle-production.up.railway.app/) | Luxury e-commerce for an Istanbul fur atelier: a 3D rotating rack lit by a chandelier, canvas fur you can stroke, scheduled occasion themes, 4 languages and 4 currencies with central-bank rates, LLM product translation, and an iOS-style admin panel. Zero npm dependencies | JavaScript · Node.js · node:sqlite · Canvas · Web Audio |
+| [**Vizyon Pelle**](https://github.com/numanak-b221210105/vizyon-pelle) · [▶ open](https://vizyonpelle.com) | Luxury e-commerce for an Istanbul fur atelier: a 3D rotating rack lit by a chandelier, canvas fur you can stroke, scheduled occasion themes, 4 languages and 4 currencies with central-bank rates, LLM product translation, and an iOS-style admin panel. Zero npm dependencies | JavaScript · Node.js · node:sqlite · Canvas · Web Audio |
 | [**Kalkan**](https://github.com/numanak-b221210105/kalkan) · [▶ open](https://numanak-b221210105.github.io/kalkan/) | Security gateway that lets AI agents use enterprise systems over MCP: Ed25519 agent tokens, RBAC with per agent rate limits, human approval for critical actions, an append only audit log and prompt injection screening of tool output | Python · FastAPI · MCP · PyJWT |
 | [**Gözcü**](https://github.com/numanak-b221210105/gozcu) · [▶ try](https://numanak-b221210105.github.io/gozcu/) | Turkish and English prompt injection detector for tool using LLM agents: attack simulation with a local agent, a 3,075 sample dataset and an SVM to MiniLM cascade (F1 91.6 % in grouped CV), served by FastAPI in Docker | Python · scikit-learn · sentence-transformers · FastAPI · Docker |
 | [**Kâtip**](https://github.com/numanak-b221210105/katip) · [▶ open](https://numanak-b221210105.github.io/katip/) | On-device speech-to-text notebook: live Whisper transcription in the browser (WebGPU/WASM), installable PWA for phone and desktop, works offline, nothing uploaded | TypeScript · Transformers.js · ONNX · PWA |
@@ -31,4 +40,4 @@ Computer Engineer, focused on **applied AI engineering and AI security**: puttin
 `Python` `TypeScript` `JavaScript` `Node.js` `C` `C#` `C++` `FastAPI` `SQL` `SQLite` `RAG` `Docker` `GitHub Actions` `LLM APIs` `MCP` `Evals` `Game AI` `Speech AI` `Canvas` `Web Audio` `i18n` `PWA` `Pyodide / WebAssembly` `QGIS`
 
 ### Contact
-💼 [linkedin.com/in/numan-ak-b93555210](https://www.linkedin.com/in/numan-ak-b93555210)
+🌐 [numanak-b221210105.github.io](https://numanak-b221210105.github.io) · 💼 [linkedin.com/in/numan-ak-b93555210](https://www.linkedin.com/in/numan-ak-b93555210) · ✉️ [numanak42@gmail.com](mailto:numanak42@gmail.com)
