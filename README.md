@@ -10,7 +10,7 @@
 > 🎓 **Computer Engineering graduate (Sakarya University) · open to full-time roles** · Istanbul / remote
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-numan--ak.github.io-3ee89a?logo=githubpages&logoColor=white)](https://numan-ak.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Numan_AK-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/numan-ak-b93555210)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Numan_AK-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/numan-ak)
 [![Email](https://img.shields.io/badge/Email-numanak42%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:numanak42@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-numanak._-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/numanak._/)
 [![CV](https://img.shields.io/badge/CV-PDF-111?logo=readthedocs&logoColor=white)](https://numan-ak.github.io/cv/Numan_AK_CV_EN.pdf)
@@ -48,6 +48,6 @@ Computer Engineer, focused on **applied AI engineering and AI security**: puttin
 `Python` `TypeScript` `JavaScript` `Node.js` `C` `C#` `C++` `FastAPI` `React` `SQL` `SQLite` `PostgreSQL / PostGIS` `RAG` `Docker` `GitHub Actions` `LLM APIs` `MCP` `Evals` `Game AI` `Speech AI` `Canvas` `Web Audio` `i18n` `PWA` `Pyodide / WebAssembly` `QGIS` `MapLibre GL`
 
 ### Contact
-🌐 [numan-ak.github.io](https://numan-ak.github.io) · 💼 [linkedin.com/in/numan-ak-b93555210](https://www.linkedin.com/in/numan-ak-b93555210) · 📷 [@numanak._](https://www.instagram.com/numanak._/) · ✉️ [numanak42@gmail.com](mailto:numanak42@gmail.com)
+🌐 [numan-ak.github.io](https://numan-ak.github.io) · 💼 [linkedin.com/in/numan-ak](https://www.linkedin.com/in/numan-ak) · 📷 [@numanak._](https://www.instagram.com/numanak._/) · ✉️ [numanak42@gmail.com](mailto:numanak42@gmail.com)
 
 <sub>Hiring? The fastest way in: open the terminal on my site and type <code>sudo hire numan</code>.</sub>
