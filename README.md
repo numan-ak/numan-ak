@@ -13,42 +13,36 @@ Computer Engineer (Sakarya University) focused on **applied AI and AI security**
 
 ### AI & security
 
-| | |
-|---|---|
-| [**Kalkan**](https://github.com/numan-ak/kalkan) · [demo](https://numan-ak.github.io/kalkan/) | MCP security gateway for AI agents: signed agent tokens, per-agent RBAC, human approval for critical actions, audit log |
-| [**Gözcü**](https://github.com/numan-ak/gozcu) · [try](https://numan-ak.github.io/gozcu/) | Turkish + English prompt-injection detector for tool-using agents (F1 91.6 %) |
-| [**Kâşif**](https://github.com/numan-ak/kasif) · [try](https://numan-ak.github.io/kasif/) | Ask your database in Turkish: questions become validated, read-only SQL |
-| [**Dayanak**](https://github.com/numan-ak/dayanak) · [try](https://numan-ak.github.io/dayanak/) | RAG assistant that cites every sentence and checks each claim against its source |
+- [**Kalkan**](https://github.com/numan-ak/kalkan) · [demo](https://numan-ak.github.io/kalkan/) – MCP security gateway for AI agents: signed agent tokens, per-agent RBAC, human approval for critical actions, audit log
+- [**Gözcü**](https://github.com/numan-ak/gozcu) · [try](https://numan-ak.github.io/gozcu/) – Turkish + English prompt-injection detector for tool-using agents (F1 91.6 %)
+- [**Kâşif**](https://github.com/numan-ak/kasif) · [try](https://numan-ak.github.io/kasif/) – Ask your database in Turkish: questions become validated, read-only SQL
+- [**Dayanak**](https://github.com/numan-ak/dayanak) · [try](https://numan-ak.github.io/dayanak/) – RAG assistant that cites every sentence and checks each claim against its source
 
 ### Games
 
-| | |
-|---|---|
-| [**Kod Adı Martı**](https://github.com/numan-ak/kod-adi-marti) · [play](https://numan-ak.github.io/kod-adi-marti/) | 3D spy story in the skies of Istanbul: you are a gull, the Agency's last agent |
-| **Nefes** · [play](https://numan-ak.github.io/nefs/) | Silhouette puzzle game: hold your breath and the past appears |
-| [**Paket**](https://github.com/numan-ak/paket) · [play](https://numan-ak.github.io/paket/) | Precision game with 40 solver-proven levels, a level editor and 4-player online races |
-| [**Meydan**](https://github.com/numan-ak/meydan) · [play](https://numan-ak.github.io/meydan/) | Ten classic games, each with a different AI and a console that shows how it thinks |
+- [**Kod Adı Martı**](https://github.com/numan-ak/kod-adi-marti) · [play](https://numan-ak.github.io/kod-adi-marti/) – 3D spy story in the skies of Istanbul: you are a gull, the Agency's last agent
+- **Nefes** · [play](https://numan-ak.github.io/nefs/) – Silhouette puzzle game: hold your breath and the past appears
+- [**Paket**](https://github.com/numan-ak/paket) · [play](https://numan-ak.github.io/paket/) – Precision game with 40 solver-proven levels, a level editor and 4-player online races
+- [**Meydan**](https://github.com/numan-ak/meydan) · [play](https://numan-ak.github.io/meydan/) – Ten classic games, each with a different AI and a console that shows how it thinks
 
 ### Products & tools
 
-| | |
-|---|---|
-| [**Vizyon Pelle**](https://github.com/numan-ak/vizyon-pelle) · [site](https://vizyonpelle.com) | E-commerce for an Istanbul fur atelier, built from scratch: 4 languages, 4 currencies, zero npm dependencies |
-| [**Ufuk**](https://github.com/numan-ak/ufuk) · [open](https://numan-ak.github.io/ufuk/) | Prayer times you read from the sky; on-device, free, no ads |
-| [**İzsürer**](https://github.com/numan-ak/izsurer) · [try](https://numan-ak.github.io/izsurer/) | Search planning for people lost in forests: probability maps, sectors, Bayesian updates |
-| [**Tellal**](https://github.com/numan-ak/tellal) · [open](https://numan-ak.github.io/tellal/) | Instagram assistant for small businesses: plans, approves and schedules posts |
+- [**Vizyon Pelle**](https://github.com/numan-ak/vizyon-pelle) · [site](https://vizyonpelle.com) – E-commerce for an Istanbul fur atelier, built from scratch: 4 languages, 4 currencies, zero npm dependencies
+- [**Ufuk**](https://github.com/numan-ak/ufuk) · [open](https://numan-ak.github.io/ufuk/) – Prayer times you read from the sky; on-device, free, no ads
+- [**İzsürer**](https://github.com/numan-ak/izsurer) · [try](https://numan-ak.github.io/izsurer/) – Search planning for people lost in forests: probability maps, sectors, Bayesian updates
+- [**Tellal**](https://github.com/numan-ak/tellal) · [open](https://numan-ak.github.io/tellal/) – Instagram assistant for small businesses: plans, approves and schedules posts
 
 <details>
 <summary><b>More projects</b></summary>
 <br>
 
-- [**Mizan**](https://github.com/numan-ak/mizan) · [try](https://numan-ak.github.io/mizan/): invoice extraction that checks the math
-- [**Kâtip**](https://github.com/numan-ak/katip) · [open](https://numan-ak.github.io/katip/): on-device Whisper speech-to-text notebook
-- [**DM Satış Asistanı**](https://github.com/numan-ak/dm-satis-asistani): AI sales assistant for Instagram DMs
-- **Arkem Esters** · [site](https://wwwprod.arkemesters.com): custom WordPress theme for a chemical plant (internship)
-- **Antiko** · [store](https://antikostore.com): my antiques e-commerce venture
-- [**OpenGL Collision Sandbox**](https://github.com/numan-ak/opengl-collision-sandbox): real-time 3D collision detection in C++
-- [**Türkiye Cartographic Map**](https://github.com/numan-ak/qgis-turkiye-kartografik-harita) · [**SAÜ Campus Map**](https://github.com/numan-ak/sau-kampus-qgis-harita): QGIS
+- [**Mizan**](https://github.com/numan-ak/mizan) · [try](https://numan-ak.github.io/mizan/) – invoice extraction that checks the math
+- [**Kâtip**](https://github.com/numan-ak/katip) · [open](https://numan-ak.github.io/katip/) – on-device Whisper speech-to-text notebook
+- [**DM Satış Asistanı**](https://github.com/numan-ak/dm-satis-asistani) – AI sales assistant for Instagram DMs
+- **Arkem Esters** · [site](https://wwwprod.arkemesters.com) – custom WordPress theme for a chemical plant (internship)
+- **Antiko** · [store](https://antikostore.com) – my antiques e-commerce venture
+- [**OpenGL Collision Sandbox**](https://github.com/numan-ak/opengl-collision-sandbox) – real-time 3D collision detection in C++
+- [**Türkiye Cartographic Map**](https://github.com/numan-ak/qgis-turkiye-kartografik-harita) · [**SAÜ Campus Map**](https://github.com/numan-ak/sau-kampus-qgis-harita) – QGIS maps
 - [**tarsau-archiver**](https://github.com/numan-ak/tarsau-archiver) (C) · [**SakaryaFitness**](https://github.com/numan-ak/SakaryaFitness) (C#)
 
 </details>
