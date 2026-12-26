@@ -11,6 +11,11 @@ Computer Engineer (Sakarya University) focused on **applied AI and AI security**
 
 **Now:** computer engineering intern at **Arkem Kimya** · co-founder and tech lead at [**Vizyon Pelle**](https://vizyonpelle.com), a fur & leather atelier in Istanbul.
 
+### Websites
+
+- [**Vizyon Pelle**](https://github.com/numan-ak/vizyon-pelle) · [vizyonpelle.com](https://vizyonpelle.com) – e-commerce for an Istanbul fur & leather atelier, built from scratch: 4 languages, 4 currencies, zero npm dependencies
+- **Arkem Esters** · [arkemesters.com](https://wwwprod.arkemesters.com) – corporate site for a chemical plant, a custom WordPress theme built from scratch (internship)
+
 ### AI & security
 
 - [**Kalkan**](https://github.com/numan-ak/kalkan) · [demo](https://numan-ak.github.io/kalkan/) – MCP security gateway for AI agents: signed agent tokens, per-agent RBAC, human approval for critical actions, audit log
@@ -27,7 +32,6 @@ Computer Engineer (Sakarya University) focused on **applied AI and AI security**
 
 ### Products & tools
 
-- [**Vizyon Pelle**](https://github.com/numan-ak/vizyon-pelle) · [site](https://vizyonpelle.com) – E-commerce for an Istanbul fur atelier, built from scratch: 4 languages, 4 currencies, zero npm dependencies
 - [**Ufuk**](https://github.com/numan-ak/ufuk) · [open](https://numan-ak.github.io/ufuk/) – Prayer times you read from the sky; on-device, free, no ads
 - [**İzsürer**](https://github.com/numan-ak/izsurer) · [try](https://numan-ak.github.io/izsurer/) – Search planning for people lost in forests: probability maps, sectors, Bayesian updates
 - [**Tellal**](https://github.com/numan-ak/tellal) · [open](https://numan-ak.github.io/tellal/) – Instagram assistant for small businesses: plans, approves and schedules posts
@@ -39,7 +43,6 @@ Computer Engineer (Sakarya University) focused on **applied AI and AI security**
 - [**Mizan**](https://github.com/numan-ak/mizan) · [try](https://numan-ak.github.io/mizan/) – invoice extraction that checks the math
 - [**Kâtip**](https://github.com/numan-ak/katip) · [open](https://numan-ak.github.io/katip/) – on-device Whisper speech-to-text notebook
 - [**DM Satış Asistanı**](https://github.com/numan-ak/dm-satis-asistani) – AI sales assistant for Instagram DMs
-- **Arkem Esters** · [site](https://wwwprod.arkemesters.com) – custom WordPress theme for a chemical plant (internship)
 - **Antiko** · [store](https://antikostore.com) – my antiques e-commerce venture
 - [**OpenGL Collision Sandbox**](https://github.com/numan-ak/opengl-collision-sandbox) – real-time 3D collision detection in C++
 - [**Türkiye Cartographic Map**](https://github.com/numan-ak/qgis-turkiye-kartografik-harita) · [**SAÜ Campus Map**](https://github.com/numan-ak/sau-kampus-qgis-harita) – QGIS maps
